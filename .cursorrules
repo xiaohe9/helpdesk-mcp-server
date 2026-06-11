@@ -1,0 +1,15 @@
+# Cursor Demo - 航班追踪系统
+
+## 技术栈
+Python 3.11 | Flask | ChromaDB | SQLite
+
+## 编码规范
+- 所有函数必须有类型注解
+- 所有外部API调用必须有 try-except + 日志
+- 使用 async/await 处理IO
+- 注释用中文
+
+## 已知陷阱
+- API返回空数据 → 必须先校验再处理
+- 时区问题 → 统一用UTC
+- 并发请求 → 加请求间隔防限流
